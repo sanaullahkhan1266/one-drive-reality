@@ -68,20 +68,20 @@ export default function TechnologyEdge() {
             >
               <div className="bg-white rounded-3xl p-8 hover:bg-gray-50 transition-all duration-500 transform hover:-translate-y-4 border border-gray-200 hover:border-gray-300 h-full shadow-lg">
                 {/* Icon */}
-                <div className="w-16 h-16 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                <div className="w-16 h-16 bg-black rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
                   <tech.icon className="w-8 h-8 text-white" />
                 </div>
 
                 {/* Content */}
-                <h3 className="text-xl font-bold mb-4">{tech.title}</h3>
-                <p className="text-gray-300 leading-relaxed mb-6">{tech.description}</p>
+                <h3 className="text-xl font-bold mb-4 text-black">{tech.title}</h3>
+                <p className="text-black leading-relaxed mb-6">{tech.description}</p>
 
                 {/* Features */}
                 <div className="space-y-3">
                   {tech.features.map((feature, featureIndex) => (
                     <div key={featureIndex} className="flex items-center gap-3">
-                      <div className="w-2 h-2 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full"></div>
-                      <span className="text-sm text-gray-300">{feature}</span>
+                      <div className="w-2 h-2 bg-black rounded-full"></div>
+                      <span className="text-sm text-black">{feature}</span>
                     </div>
                   ))}
                 </div>
@@ -99,8 +99,8 @@ export default function TechnologyEdge() {
           className="mb-16"
         >
           <div className="text-center mb-12">
-            <h3 className="text-3xl font-bold mb-4">Innovation at Every Level</h3>
-            <p className="text-gray-300 text-lg max-w-2xl mx-auto">
+            <h3 className="text-3xl font-bold mb-4 text-black">Innovation at Every Level</h3>
+            <p className="text-black text-lg max-w-2xl mx-auto">
               Experience the future of real estate with our advanced technology stack
             </p>
           </div>
@@ -113,13 +113,13 @@ export default function TechnologyEdge() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="text-center p-6 bg-gray-800 rounded-2xl hover:bg-gray-750 transition-all duration-300 border border-gray-700"
+                className="text-center p-6 bg-white rounded-2xl hover:bg-gray-50 transition-all duration-300 border border-gray-200 shadow-lg"
               >
-                <div className="w-12 h-12 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-xl flex items-center justify-center mx-auto mb-4">
+                <div className="w-12 h-12 bg-black rounded-xl flex items-center justify-center mx-auto mb-4">
                   <innovation.icon className="w-6 h-6 text-white" />
                 </div>
-                <h4 className="font-bold mb-2">{innovation.title}</h4>
-                <p className="text-sm text-gray-400">{innovation.description}</p>
+                <h4 className="font-bold mb-2 text-black">{innovation.title}</h4>
+                <p className="text-sm text-black">{innovation.description}</p>
               </motion.div>
             ))}
           </div>
@@ -133,20 +133,20 @@ export default function TechnologyEdge() {
           viewport={{ once: true }}
           className="relative"
         >
-          <div className="bg-gradient-to-r from-cyan-500/10 to-blue-500/10 rounded-3xl p-8 border border-cyan-500/20 backdrop-blur-sm">
+          <div className="bg-white rounded-3xl p-8 border border-gray-200 shadow-lg">
             <div className="grid lg:grid-cols-2 gap-8 items-center">
               <div>
                 <div className="flex items-center gap-3 mb-6">
-                  <div className="w-10 h-10 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-lg flex items-center justify-center">
+                  <div className="w-10 h-10 bg-black rounded-lg flex items-center justify-center">
                     <Cpu className="w-5 h-5 text-white" />
                   </div>
-                  <span className="text-cyan-400 font-semibold text-sm uppercase tracking-wide">Patent Pending</span>
+                  <span className="text-black font-semibold text-sm uppercase tracking-wide">Patent Pending</span>
                 </div>
                 
-                <h3 className="text-3xl font-bold mb-4">
+                <h3 className="text-3xl font-bold mb-4 text-black">
                   Introducing CYPS Technology
                 </h3>
-                <p className="text-gray-300 leading-relaxed mb-6">
+                <p className="text-black leading-relaxed mb-6">
                   Our proprietary Comprehensive Yield Property System (CYPS) is a groundbreaking 
                   technology that integrates AI, IoT, and blockchain to deliver unparalleled 
                   property management and investment optimization.
@@ -156,7 +156,7 @@ export default function TechnologyEdge() {
                   <motion.button
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
-                    className="bg-gradient-to-r from-cyan-400 to-blue-500 text-white px-6 py-3 rounded-xl font-semibold flex items-center gap-2 hover:shadow-lg transition-all duration-300"
+                    className="bg-black text-white px-6 py-3 rounded-xl font-semibold flex items-center gap-2 hover:bg-gray-800 transition-all duration-300"
                   >
                     Learn More About CYPS
                     <ArrowRight className="w-4 h-4" />
@@ -164,7 +164,7 @@ export default function TechnologyEdge() {
                   <motion.button
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
-                    className="border border-cyan-400 text-cyan-400 px-6 py-3 rounded-xl font-semibold hover:bg-cyan-400 hover:text-white transition-all duration-300"
+                    className="border border-black text-black px-6 py-3 rounded-xl font-semibold hover:bg-black hover:text-white transition-all duration-300"
                   >
                     Request Demo
                   </motion.button>
@@ -172,27 +172,26 @@ export default function TechnologyEdge() {
               </div>
 
               <div className="relative">
-                <div className="absolute inset-0 bg-gradient-to-r from-cyan-400/20 to-blue-500/20 rounded-2xl blur-xl"></div>
-                <div className="relative bg-gray-800 rounded-2xl p-6 border border-gray-600">
+                <div className="bg-white rounded-2xl p-6 border border-gray-200 shadow-lg">
                   <div className="text-center">
-                    <div className="text-4xl font-bold text-cyan-400 mb-2">CYPS</div>
-                    <div className="text-sm text-gray-400 mb-4">Patent-Pending Technology</div>
+                    <div className="text-4xl font-bold text-black mb-2">CYPS</div>
+                    <div className="text-sm text-black mb-4">Patent-Pending Technology</div>
                     <div className="grid grid-cols-2 gap-4 text-xs">
-                      <div className="bg-gray-700 rounded-lg p-3">
-                        <div className="text-cyan-400 font-semibold">AI-Powered</div>
-                        <div className="text-gray-400">Analytics</div>
+                      <div className="bg-gray-100 rounded-lg p-3">
+                        <div className="text-black font-semibold">AI-Powered</div>
+                        <div className="text-gray-600">Analytics</div>
                       </div>
-                      <div className="bg-gray-700 rounded-lg p-3">
-                        <div className="text-blue-400 font-semibold">IoT</div>
-                        <div className="text-gray-400">Integration</div>
+                      <div className="bg-gray-100 rounded-lg p-3">
+                        <div className="text-black font-semibold">IoT</div>
+                        <div className="text-gray-600">Integration</div>
                       </div>
-                      <div className="bg-gray-700 rounded-lg p-3">
-                        <div className="text-purple-400 font-semibold">Blockchain</div>
-                        <div className="text-gray-400">Security</div>
+                      <div className="bg-gray-100 rounded-lg p-3">
+                        <div className="text-black font-semibold">Blockchain</div>
+                        <div className="text-gray-600">Security</div>
                       </div>
-                      <div className="bg-gray-700 rounded-lg p-3">
-                        <div className="text-green-400 font-semibold">Real-time</div>
-                        <div className="text-gray-400">Monitoring</div>
+                      <div className="bg-gray-100 rounded-lg p-3">
+                        <div className="text-black font-semibold">Real-time</div>
+                        <div className="text-gray-600">Monitoring</div>
                       </div>
                     </div>
                   </div>
