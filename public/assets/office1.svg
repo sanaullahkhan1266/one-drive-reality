@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700">
+  <defs>
+    <linearGradient id="cityBg" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="skyscraper" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="glassPanel1" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="glassPanel2" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+    </linearGradient>
+    <linearGradient id="glassPanel3" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <filter id="buildingShadow">
+      <feDropShadow dx="2" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+    <filter id="officeGlow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Urban sky background -->
+  <rect width="1000" height="700" fill="url(#cityBg)"/>
+  
+  <!-- Distant city silhouette -->
+  <g fill="#64748b" opacity="0.3">
+    <rect x="0" y="500" width="80" height="200"/>
+    <rect x="50" y="480" width="60" height="220"/>
+    <rect x="920" y="520" width="80" height="180"/>
+    <rect x="950" y="490" width="50" height="210"/>
+  </g>
+  
+  <!-- Main office building -->
+  <rect x="120" y="180" width="760" height="440" rx="24" fill="url(#skyscraper)" filter="url(#buildingShadow)"/>
+  
+  <!-- Glass facade panels -->
+  <rect x="160" y="220" width="200" height="360" rx="12" fill="url(#glassPanel1)" opacity="0.8" filter="url(#buildingShadow)"/>
+  <rect x="380" y="220" width="200" height="360" rx="12" fill="url(#glassPanel2)" opacity="0.8" filter="url(#buildingShadow)"/>
+  <rect x="600" y="220" width="220" height="360" rx="12" fill="url(#glassPanel3)" opacity="0.8" filter="url(#buildingShadow)"/>
+  
+  <!-- Window grids -->
+  <g stroke="#1e293b" stroke-width="2" fill="none" opacity="0.6">
+    <!-- Building 1 windows -->
+    <line x1="200" y1="220" x2="200" y2="580"/>
+    <line x1="240" y1="220" x2="240" y2="580"/>
+    <line x1="280" y1="220" x2="280" y2="580"/>
+    <line x1="320" y1="220" x2="320" y2="580"/>
+    
+    <line x1="160" y1="260" x2="360" y2="260"/>
+    <line x1="160" y1="320" x2="360" y2="320"/>
+    <line x1="160" y1="380" x2="360" y2="380"/>
+    <line x1="160" y1="440" x2="360" y2="440"/>
+    <line x1="160" y1="500" x2="360" y2="500"/>
+    
+    <!-- Building 2 windows -->
+    <line x1="420" y1="220" x2="420" y2="580"/>
+    <line x1="460" y1="220" x2="460" y2="580"/>
+    <line x1="500" y1="220" x2="500" y2="580"/>
+    <line x1="540" y1="220" x2="540" y2="580"/>
+    
+    <line x1="380" y1="260" x2="580" y2="260"/>
+    <line x1="380" y1="320" x2="580" y2="320"/>
+    <line x1="380" y1="380" x2="580" y2="380"/>
+    <line x1="380" y1="440" x2="580" y2="440"/>
+    <line x1="380" y1="500" x2="580" y2="500"/>
+    
+    <!-- Building 3 windows -->
+    <line x1="640" y1="220" x2="640" y2="580"/>
+    <line x1="680" y1="220" x2="680" y2="580"/>
+    <line x1="720" y1="220" x2="720" y2="580"/>
+    <line x1="760" y1="220" x2="760" y2="580"/>
+    
+    <line x1="600" y1="260" x2="820" y2="260"/>
+    <line x1="600" y1="320" x2="820" y2="320"/>
+    <line x1="600" y1="380" x2="820" y2="380"/>
+    <line x1="600" y1="440" x2="820" y2="440"/>
+    <line x1="600" y1="500" x2="820" y2="500"/>
+  </g>
+  
+  <!-- Illuminated office windows -->
+  <g fill="#fbbf24" opacity="0.7">
+    <!-- Random lit offices -->
+    <rect x="180" y="240" width="35" height="35" filter="url(#officeGlow)"/>
+    <rect x="260" y="280" width="35" height="35" filter="url(#officeGlow)"/>
+    <rect x="200" y="360" width="35" height="35" filter="url(#officeGlow)"/>
+    <rect x="300" y="420" width="35" height="35" filter="url(#officeGlow)"/>
+    <rect x="240" y="480" width="35" height="35" filter="url(#officeGlow)"/>
+    
+    <rect x="400" y="240" width="35" height="35" filter="url(#officeGlow)"/>
+    <rect x="480" y="300" width="35" height="35" filter="url(#officeGlow)"/>
+    <rect x="440" y="380" width="35" height="35" filter="url(#officeGlow)"/>
+    <rect x="520" y="460" width="35" height="35" filter="url(#officeGlow)"/>
+    
+    <rect x="620" y="260" width="35" height="35" filter="url(#officeGlow)"/>
+    <rect x="700" y="320" width="35" height="35" filter="url(#officeGlow)"/>
+    <rect x="660" y="400" width="35" height="35" filter="url(#officeGlow)"/>
+    <rect x="740" y="480" width="35" height="35" filter="url(#officeGlow)"/>
+  </g>
+  
+  <!-- Building entrance -->
+  <rect x="440" y="530" width="120" height="90" rx="8" fill="#374151" filter="url(#buildingShadow)"/>
+  <rect x="460" y="550" width="35" height="50" rx="4" fill="#1f2937"/>
+  <rect x="505" y="550" width="35" height="50" rx="4" fill="#1f2937"/>
+  <circle cx="475" cy="575" r="2" fill="#fbbf24"/>
+  <circle cx="525" cy="575" r="2" fill="#fbbf24"/>
+  
+  <!-- Corporate logo space -->
+  <rect x="450" y="200" width="100" height="30" rx="4" fill="#1e293b" opacity="0.8"/>
+  <rect x="460" y="208" width="80" height="4" rx="2" fill="#0ea5e9"/>
+  <rect x="460" y="218" width="80" height="4" rx="2" fill="#06b6d4"/>
+  
+  <!-- Urban details -->
+  <g fill="#64748b" opacity="0.4">
+    <rect x="0" y="620" width="1000" height="80" fill="#475569" opacity="0.2"/>
+    <rect x="100" y="630" width="20" height="15" rx="2"/>
+    <rect x="130" y="635" width="15" height="10" rx="1"/>
+    <rect x="870" y="630" width="18" height="12" rx="2"/>
+    <rect x="900" y="635" width="22" height="8" rx="1"/>
+  </g>
+  
+  <!-- Title and location -->
+  <text x="140" y="140" font-family="Inter, system-ui, sans-serif" font-size="42" font-weight="900" fill="#1e293b" letter-spacing="-0.02em">Executive Tower</text>
+  <text x="140" y="175" font-family="Inter, system-ui, sans-serif" font-size="22" fill="#64748b" font-weight="600">Premium Office Space • Manhattan</text>
+  
+  <!-- Location pin -->
+  <circle cx="120" cy="170" r="8" fill="#0ea5e9"/>
+  <circle cx="120" cy="170" r="3" fill="#ffffff"/>
+  
+  <!-- Decorative accent -->
+  <rect x="140" y="190" width="90" height="3" rx="1.5" fill="#06b6d4"/>
+</svg>

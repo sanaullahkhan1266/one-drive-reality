@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="buildingGradient" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="50%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="roofGradient" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#374151"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="skyGradient" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="8" stdDeviation="4" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Sky background -->
+  <rect width="1200" height="900" fill="url(#skyGradient)"/>
+  
+  <!-- Clouds -->
+  <g fill="#ffffff" opacity="0.4">
+    <ellipse cx="200" cy="150" rx="80" ry="30"/>
+    <ellipse cx="180" cy="140" rx="60" ry="25"/>
+    <ellipse cx="220" cy="140" rx="50" ry="20"/>
+    
+    <ellipse cx="800" cy="120" rx="100" ry="35"/>
+    <ellipse cx="780" cy="110" rx="70" ry="28"/>
+    <ellipse cx="820" cy="110" rx="60" ry="22"/>
+    
+    <ellipse cx="1000" cy="180" rx="90" ry="32"/>
+    <ellipse cx="980" cy="170" rx="65" ry="26"/>
+  </g>
+  
+  <g transform="translate(120,100)">
+    <!-- Main building with shadow -->
+    <rect x="0" y="200" width="760" height="420" rx="20" fill="url(#buildingGradient)" filter="url(#shadow)"/>
+    
+    <!-- Roof with gradient -->
+    <polygon points="0,200 380,60 760,200 760,220 0,220" fill="url(#roofGradient)" filter="url(#shadow)"/>
+    
+    <!-- Windows with modern styling -->
+    <g fill="#1e40af" opacity="0.3">
+      <rect x="80" y="280" width="60" height="80" rx="8"/>
+      <rect x="160" y="280" width="60" height="80" rx="8"/>
+      <rect x="240" y="280" width="60" height="80" rx="8"/>
+      <rect x="320" y="280" width="60" height="80" rx="8"/>
+      <rect x="400" y="280" width="60" height="80" rx="8"/>
+      <rect x="480" y="280" width="60" height="80" rx="8"/>
+      <rect x="560" y="280" width="60" height="80" rx="8"/>
+      
+      <rect x="80" y="380" width="60" height="80" rx="8"/>
+      <rect x="160" y="380" width="60" height="80" rx="8"/>
+      <rect x="240" y="380" width="60" height="80" rx="8"/>
+      <rect x="320" y="380" width="60" height="80" rx="8"/>
+      <rect x="400" y="380" width="60" height="80" rx="8"/>
+      <rect x="480" y="380" width="60" height="80" rx="8"/>
+      <rect x="560" y="380" width="60" height="80" rx="8"/>
+      
+      <rect x="80" y="480" width="60" height="80" rx="8"/>
+      <rect x="160" y="480" width="60" height="80" rx="8"/>
+      <rect x="240" y="480" width="60" height="80" rx="8"/>
+      <rect x="320" y="480" width="60" height="80" rx="8"/>
+      <rect x="400" y="480" width="60" height="80" rx="8"/>
+      <rect x="480" y="480" width="60" height="80" rx="8"/>
+      <rect x="560" y="480" width="60" height="80" rx="8"/>
+    </g>
+    
+    <!-- Glowing windows effect -->
+    <g fill="#60a5fa" opacity="0.8">
+      <rect x="160" y="280" width="60" height="80" rx="8" filter="url(#glow)"/>
+      <rect x="320" y="380" width="60" height="80" rx="8" filter="url(#glow)"/>
+      <rect x="480" y="280" width="60" height="80" rx="8" filter="url(#glow)"/>
+      <rect x="400" y="480" width="60" height="80" rx="8" filter="url(#glow)"/>
+    </g>
+    
+    <!-- Main entrance -->
+    <rect x="340" y="520" width="80" height="100" rx="12" fill="#1f2937" stroke="#374151" stroke-width="2"/>
+    <circle cx="410" cy="570" r="3" fill="#fbbf24"/>
+    
+    <!-- Logo/Brand text with better styling -->
+    <text x="0" y="150" font-size="52" font-family="Inter, system-ui, sans-serif" fill="#1e293b" font-weight="900" letter-spacing="-0.02em">One Drive Realty</text>
+    <text x="0" y="190" font-size="24" font-family="Inter, system-ui, sans-serif" fill="#475569" font-weight="500">Premium Properties &amp; Modern Living</text>
+    
+    <!-- Decorative accent -->
+    <rect x="0" y="200" width="60" height="4" rx="2" fill="#3b82f6"/>
+  </g>
+</svg>

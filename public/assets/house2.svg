@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700">
+  <defs>
+    <linearGradient id="eveningSky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="50%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="luxeHouse" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="modernRoof" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#374151"/>
+      <stop offset="100%" stop-color="#1f2937"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="70%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </radialGradient>
+    <filter id="luxeShadow">
+      <feDropShadow dx="0" dy="12" stdDeviation="8" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+    <filter id="warmGlow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Evening sky -->
+  <rect width="1000" height="700" fill="url(#eveningSky)"/>
+  
+  <!-- Stars -->
+  <g fill="#ffffff" opacity="0.8">
+    <circle cx="150" cy="80" r="1.5"/>
+    <circle cx="250" cy="120" r="1"/>
+    <circle cx="300" cy="90" r="1.5"/>
+    <circle cx="400" cy="110" r="1"/>
+    <circle cx="600" cy="70" r="1.5"/>
+    <circle cx="750" cy="100" r="1"/>
+    <circle cx="850" cy="85" r="1.5"/>
+    <circle cx="900" cy="130" r="1"/>
+  </g>
+  
+  <!-- Moon -->
+  <circle cx="850" cy="120" r="35" fill="url(#moonGlow)" opacity="0.9"/>
+  <circle cx="850" cy="120" r="45" fill="#f8fafc" opacity="0.2"/>
+  
+  <!-- Modern house structure -->
+  <rect x="120" y="300" width="760" height="280" rx="20" fill="url(#luxeHouse)" filter="url(#luxeShadow)"/>
+  
+  <!-- Contemporary angled roof -->
+  <polygon points="100,300 500,180 900,300 900,320 100,320" fill="url(#modernRoof)" filter="url(#luxeShadow)"/>
+  
+  <!-- Glass facade sections -->
+  <g fill="#1e293b" opacity="0.8">
+    <rect x="160" y="340" width="150" height="200" rx="8" filter="url(#luxeShadow)"/>
+    <rect x="340" y="340" width="150" height="200" rx="8" filter="url(#luxeShadow)"/>
+    <rect x="520" y="340" width="150" height="200" rx="8" filter="url(#luxeShadow)"/>
+    <rect x="700" y="340" width="140" height="200" rx="8" filter="url(#luxeShadow)"/>
+  </g>
+  
+  <!-- Interior lighting (warm glow) -->
+  <g fill="#fbbf24" opacity="0.7">
+    <rect x="160" y="340" width="150" height="200" rx="8" filter="url(#warmGlow)"/>
+    <rect x="520" y="340" width="150" height="200" rx="8" filter="url(#warmGlow)"/>
+  </g>
+  
+  <!-- Window frames and details -->
+  <g fill="none" stroke="#64748b" stroke-width="2" opacity="0.6">
+    <!-- Vertical divisions -->
+    <line x1="235" y1="340" x2="235" y2="540"/>
+    <line x1="415" y1="340" x2="415" y2="540"/>
+    <line x1="595" y1="340" x2="595" y2="540"/>
+    <line x1="770" y1="340" x2="770" y2="540"/>
+    
+    <!-- Horizontal divisions -->
+    <line x1="160" y1="420" x2="310" y2="420"/>
+    <line x1="340" y1="420" x2="490" y2="420"/>
+    <line x1="520" y1="420" x2="670" y2="420"/>
+    <line x1="700" y1="420" x2="840" y2="420"/>
+  </g>
+  
+  <!-- Main entrance -->
+  <rect x="430" y="480" width="140" height="100" rx="8" fill="#374151" filter="url(#luxeShadow)"/>
+  <rect x="445" y="495" width="50" height="70" rx="4" fill="#1f2937"/>
+  <rect x="525" y="495" width="50" height="70" rx="4" fill="#1f2937"/>
+  <circle cx="460" cy="530" r="2" fill="#fbbf24"/>
+  <circle cx="560" cy="530" r="2" fill="#fbbf24"/>
+  
+  <!-- Landscape elements -->
+  <g fill="#065f46" opacity="0.6">
+    <ellipse cx="80" cy="600" rx="60" ry="20"/>
+    <ellipse cx="920" cy="590" rx="50" ry="18"/>
+    <rect x="0" y="580" width="1000" height="120" fill="#064e3b" opacity="0.3"/>
+  </g>
+  
+  <!-- Architectural accents -->
+  <rect x="100" y="295" width="800" height="8" rx="4" fill="#475569" opacity="0.8"/>
+  <rect x="120" y="575" width="760" height="5" rx="2.5" fill="#475569" opacity="0.6"/>
+  
+  <!-- Modern pathway lighting -->
+  <g fill="#fbbf24" opacity="0.5">
+    <circle cx="300" cy="620" r="4"/>
+    <circle cx="400" cy="630" r="4"/>
+    <circle cx="500" cy="620" r="4"/>
+    <circle cx="600" cy="630" r="4"/>
+    <circle cx="700" cy="620" r="4"/>
+  </g>
+  
+  <!-- Title and location -->
+  <text x="140" y="140" font-family="Inter, system-ui, sans-serif" font-size="42" font-weight="900" fill="#f8fafc" letter-spacing="-0.02em">Luxe Villa</text>
+  <text x="140" y="180" font-family="Inter, system-ui, sans-serif" font-size="22" fill="#cbd5e1" font-weight="600">Premium Residential • Kuala Lumpur</text>
+  
+  <!-- Location pin -->
+  <circle cx="120" cy="175" r="8" fill="#10b981"/>
+  <circle cx="120" cy="175" r="3" fill="#ffffff"/>
+  
+  <!-- Decorative accent -->
+  <rect x="140" y="195" width="80" height="3" rx="1.5" fill="#06b6d4"/>
+</svg>
