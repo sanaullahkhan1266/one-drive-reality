@@ -141,7 +141,7 @@ export default function TestimonialsPartners() {
   }, [])
 
   return (
-    <section ref={sectionRef} id="testimonials" className="py-20 bg-gradient-to-br from-gray-50 to-blue-50">
+    <section ref={sectionRef} id="testimonials" className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">
@@ -151,7 +151,7 @@ export default function TestimonialsPartners() {
             transition={{ duration: 0.6 }}
             className="mb-4"
           >
-            <span className="inline-block px-4 py-2 bg-green-100 text-green-600 rounded-full text-sm font-semibold mb-4">
+            <span className="inline-block px-4 py-2 bg-gray-100 text-black rounded-full text-sm font-semibold mb-4">
               ⭐ Trusted by Thousands
             </span>
           </motion.div>
@@ -159,15 +159,15 @@ export default function TestimonialsPartners() {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-4xl md:text-6xl font-extrabold text-gray-900 mb-4"
+            className="text-4xl md:text-6xl font-extrabold text-black mb-4"
           >
-            What Our <span className="bg-gradient-to-r from-green-600 to-blue-600 bg-clip-text text-transparent">Community</span> Says
+            What Our <span className="text-black">Community</span> Says
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-xl text-gray-600 max-w-2xl mx-auto"
+            className="text-xl text-black max-w-2xl mx-auto"
           >
             Join thousands of satisfied agents, investors, and partners who trust our platform.
           </motion.p>

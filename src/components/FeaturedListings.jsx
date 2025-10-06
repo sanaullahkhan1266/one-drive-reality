@@ -16,57 +16,12 @@ import 'swiper/css/effect-coverflow'
 gsap.registerPlugin(ScrollTrigger)
 
 function AdvancedListingCard({ item, index }) {
-  const cardRef = useRef(null)
-  
-  useEffect(() => {
-    const card = cardRef.current
-    if (!card) return
-
-    // 3D tilt effect on hover
-    const handleMouseMove = (e) => {
-      const rect = card.getBoundingClientRect()
-      const x = e.clientX - rect.left
-      const y = e.clientY - rect.top
-      const centerX = rect.width / 2
-      const centerY = rect.height / 2
-      const rotateX = (y - centerY) / 10
-      const rotateY = (centerX - x) / 10
-      
-      gsap.to(card, {
-        duration: 0.3,
-        rotateX: rotateX,
-        rotateY: rotateY,
-        transformPerspective: 1000,
-        ease: 'power2.out'
-      })
-    }
-
-    const handleMouseLeave = () => {
-      gsap.to(card, {
-        duration: 0.5,
-        rotateX: 0,
-        rotateY: 0,
-        ease: 'power2.out'
-      })
-    }
-
-    card.addEventListener('mousemove', handleMouseMove)
-    card.addEventListener('mouseleave', handleMouseLeave)
-
-    return () => {
-      card.removeEventListener('mousemove', handleMouseMove)
-      card.removeEventListener('mouseleave', handleMouseLeave)
-    }
-  }, [])
-
   return (
     <motion.div 
-      ref={cardRef}
       initial={{ opacity: 0, y: 50 }}
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6, delay: index * 0.1 }}
       className="group cursor-pointer"
-      style={{ transformStyle: 'preserve-3d' }}
     >
       <div className="relative bg-white rounded-3xl shadow-2xl overflow-hidden border border-gray-100 transition-all duration-500 group-hover:shadow-3xl">
         {/* Image Container */}
@@ -95,14 +50,14 @@ function AdvancedListingCard({ item, index }) {
               <motion.button
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.95 }}
-                className="p-3 bg-white/90 backdrop-blur-sm rounded-full text-gray-900 hover:bg-white transition-colors"
+                className="p-3 bg-black rounded-full text-white hover:bg-gray-800 transition-colors"
               >
                 <Eye className="w-5 h-5" />
               </motion.button>
               <motion.button
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.95 }}
-                className="p-3 bg-white/90 backdrop-blur-sm rounded-full text-gray-900 hover:bg-white transition-colors"
+                className="p-3 bg-black rounded-full text-white hover:bg-gray-800 transition-colors"
               >
                 <Phone className="w-5 h-5" />
               </motion.button>
@@ -113,15 +68,15 @@ function AdvancedListingCard({ item, index }) {
         {/* Content */}
         <div className="p-6">
           <div className="flex items-start justify-between mb-3">
-            <h4 className="text-xl font-bold text-gray-900 group-hover:text-blue-600 transition-colors">
+            <h4 className="text-xl font-bold text-black transition-colors">
               {item.title}
             </h4>
-            <div className="text-2xl font-extrabold text-green-600">
+            <div className="text-2xl font-extrabold text-black">
               ${item.price.toLocaleString()}
             </div>
           </div>
           
-          <div className="flex items-center text-gray-600 mb-4">
+          <div className="flex items-center text-black mb-4">
             <MapPin className="w-4 h-4 mr-2" />
             <span className="text-sm">{item.location}</span>
           </div>
@@ -184,7 +139,7 @@ export default function FeaturedListings({ filters }) {
   }, [])
 
   return (
-    <section ref={sectionRef} id="listings" className="py-20 bg-gradient-to-br from-gray-50 to-blue-50 overflow-hidden">
+    <section ref={sectionRef} id="listings" className="py-20 bg-white overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="section-header text-center mb-16">
           <motion.div
@@ -193,7 +148,7 @@ export default function FeaturedListings({ filters }) {
             transition={{ duration: 0.6 }}
             className="mb-4"
           >
-            <span className="inline-block px-4 py-2 bg-blue-100 text-blue-600 rounded-full text-sm font-semibold mb-4">
+            <span className="inline-block px-4 py-2 bg-gray-100 text-black rounded-full text-sm font-semibold mb-4">
               Premium Properties
             </span>
           </motion.div>
@@ -201,15 +156,15 @@ export default function FeaturedListings({ filters }) {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-4xl md:text-6xl font-extrabold text-gray-900 mb-4"
+            className="text-4xl md:text-6xl font-extrabold text-black mb-4"
           >
-            Featured <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Listings</span>
+            Featured <span className="text-black">Listings</span>
           </motion.h2>
           <motion.p 
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-xl text-gray-600 max-w-2xl mx-auto"
+            className="text-xl text-black max-w-2xl mx-auto"
           >
             Discover our carefully curated selection of premium residential, commercial, and agricultural properties.
           </motion.p>
@@ -224,20 +179,20 @@ export default function FeaturedListings({ filters }) {
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.9 }}
                 onClick={() => swiperRef.current?.slidePrev()}
-                className="swiper-button-prev-custom p-3 bg-white rounded-full shadow-lg hover:shadow-xl border border-gray-200 transition-all duration-300"
+                className="swiper-button-prev-custom p-3 bg-black rounded-full shadow-lg hover:shadow-xl transition-all duration-300"
               >
-                <ChevronLeft className="w-6 h-6 text-gray-600" />
+                <ChevronLeft className="w-6 h-6 text-white" />
               </motion.button>
-              <span className="text-sm text-gray-500 font-medium px-4">
+              <span className="text-sm text-black font-medium px-4">
                 {filtered.length} Properties
               </span>
               <motion.button
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.9 }}
                 onClick={() => swiperRef.current?.slideNext()}
-                className="swiper-button-next-custom p-3 bg-white rounded-full shadow-lg hover:shadow-xl border border-gray-200 transition-all duration-300"
+                className="swiper-button-next-custom p-3 bg-black rounded-full shadow-lg hover:shadow-xl transition-all duration-300"
               >
-                <ChevronRight className="w-6 h-6 text-gray-600" />
+                <ChevronRight className="w-6 h-6 text-white" />
               </motion.button>
             </div>
           </div>
