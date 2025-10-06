@@ -17,13 +17,13 @@ export default function Navbar() {
         initial={{ y: -20, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.6 }}
-        className="backdrop-blur-md bg-white/80 border-b border-gray-200 shadow-sm"
+        className="backdrop-blur-md bg-white/95 border-b border-black shadow-sm"
       >
         <div className="container flex items-center justify-between h-16">
           {/* Logo */}
           <motion.a 
             href="#top" 
-            className="flex items-center gap-3 font-black text-xl text-gray-900 hover:text-black transition-colors"
+            className="flex items-center gap-3 font-black text-xl text-black hover:text-gray-700 transition-colors"
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
           >
@@ -42,7 +42,7 @@ export default function Navbar() {
               <motion.a 
                 key={link.href} 
                 href={link.href} 
-                className="text-sm font-medium text-gray-700 hover:text-black transition-all duration-300 relative group"
+                className="text-sm font-medium text-black hover:text-gray-600 transition-all duration-300 relative group"
                 initial={{ opacity: 0, y: -10 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: index * 0.1, duration: 0.5 }}
@@ -71,7 +71,7 @@ export default function Navbar() {
             </motion.a>
             <motion.a 
               href="#listings" 
-              className="px-5 py-2.5 rounded-full border-2 border-gray-300 text-sm font-semibold text-gray-700 hover:border-black hover:text-black transition-all duration-300 bg-white hover:bg-gray-50"
+              className="px-5 py-2.5 rounded-full border-2 border-black text-sm font-semibold text-black hover:bg-black hover:text-white transition-all duration-300 bg-white"
               whileHover={{ scale: 1.05, y: -2 }}
               whileTap={{ scale: 0.95 }}
               initial={{ opacity: 0, x: 20 }}

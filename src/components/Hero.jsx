@@ -55,10 +55,6 @@ export default function Hero({ onSearch }) {
   const [currentImageIndex, setCurrentImageIndex] = useState(0)
   
   const heroRef = useRef(null)
-  const backgroundRef = useRef(null)
-  const { scrollY } = useScroll()
-  const y = useTransform(scrollY, [0, 1000], [0, -200])
-  const opacity = useTransform(scrollY, [0, 500], [1, 0])
 
   // Auto-rotate images every 5 seconds
   useEffect(() => {
@@ -76,34 +72,6 @@ export default function Hero({ onSearch }) {
     setCurrentImageIndex((prev) => (prev - 1 + propertyImages.length) % propertyImages.length)
   }
 
-  useEffect(() => {
-    const hero = heroRef.current
-    if (!hero) return
-
-    // Floating animation for hero elements
-    const floatingElements = hero.querySelectorAll('.floating-element')
-    floatingElements.forEach((el, index) => {
-      gsap.to(el, {
-        y: Math.sin(index) * 10,
-        duration: 3 + index * 0.5,
-        repeat: -1,
-        yoyo: true,
-        ease: 'sine.inOut',
-        delay: index * 0.2
-      })
-    })
-
-    // Parallax background
-    gsap.to(backgroundRef.current, {
-      yPercent: -50,
-      scrollTrigger: {
-        trigger: hero,
-        start: 'top bottom',
-        end: 'bottom top',
-        scrub: 1
-      }
-    })
-  }, [])
 
   const handleSearch = (e) => {
     e.preventDefault()
@@ -115,11 +83,7 @@ export default function Hero({ onSearch }) {
   return (
     <section ref={heroRef} id="top" className="relative min-h-screen overflow-hidden">
       {/* Dynamic Background Carousel */}
-      <motion.div 
-        ref={backgroundRef}
-        className="absolute inset-0"
-        style={{ y }}
-      >
+      <div className="absolute inset-0">
         <AnimatePresence mode="wait">
           <motion.div
             key={currentImageIndex}
@@ -135,11 +99,11 @@ export default function Hero({ onSearch }) {
               className="w-full h-full object-cover"
               loading="eager"
             />
-            <div className="absolute inset-0 bg-white/90" />
-            <div className="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-white/70" />
+            <div className="absolute inset-0 bg-white/30" />
+            <div className="absolute inset-0 bg-gradient-to-r from-white/40 via-white/20 to-transparent" />
           </motion.div>
         </AnimatePresence>
-      </motion.div>
+      </div>
 
       {/* Main Content - Full Page Layout */}
       <div className="relative z-10 min-h-screen flex items-center">

@@ -71,9 +71,9 @@ const partners = [
 ]
 
 const stats = [
-  { icon: Users, number: '500+', label: 'Active Agents', color: 'text-blue-600' },
-  { icon: Award, number: '98%', label: 'Satisfaction Rate', color: 'text-green-600' },
-  { icon: TrendingUp, number: '$2B+', label: 'Properties Sold', color: 'text-purple-600' }
+  { icon: Users, number: '500+', label: 'Active Agents', color: 'text-black' },
+  { icon: Award, number: '98%', label: 'Satisfaction Rate', color: 'text-black' },
+  { icon: TrendingUp, number: '$2B+', label: 'Properties Sold', color: 'text-black' }
 ]
 
 const TestimonialCard = ({ testimonial, isActive }) => (
@@ -82,20 +82,20 @@ const TestimonialCard = ({ testimonial, isActive }) => (
     animate={{ opacity: isActive ? 1 : 0.7, scale: isActive ? 1 : 0.95 }}
     className="bg-white rounded-3xl p-8 shadow-2xl border border-gray-100 h-full"
   >
-    <Quote className="w-12 h-12 text-blue-500 mb-6" />
-    <p className="text-lg text-gray-700 leading-relaxed mb-6 italic">
+    <Quote className="w-12 h-12 text-black mb-6" />
+    <p className="text-lg text-black leading-relaxed mb-6 italic">
       "{testimonial.quote}"
     </p>
     
     <div className="flex items-center justify-between">
       <div className="flex items-center gap-4">
-        <div className="w-12 h-12 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white font-bold">
+        <div className="w-12 h-12 bg-black rounded-full flex items-center justify-center text-white font-bold">
           {testimonial.author.split(' ').map(n => n[0]).join('')}
         </div>
         <div>
-          <div className="font-bold text-gray-900">{testimonial.author}</div>
-          <div className="text-sm text-gray-600">{testimonial.role}</div>
-          <div className="text-xs text-gray-500">{testimonial.company}</div>
+          <div className="font-bold text-black">{testimonial.author}</div>
+          <div className="text-sm text-black">{testimonial.role}</div>
+          <div className="text-xs text-black">{testimonial.company}</div>
         </div>
       </div>
       
@@ -253,17 +253,17 @@ export default function TestimonialsPartners() {
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.9 }}
               onClick={() => swiperRef.current?.slidePrev()}
-              className="p-3 bg-white rounded-full shadow-lg hover:shadow-xl border border-gray-200 transition-all duration-300"
+              className="p-3 bg-black rounded-full shadow-lg hover:shadow-xl transition-all duration-300"
             >
-              <ChevronLeft className="w-6 h-6 text-gray-600" />
+              <ChevronLeft className="w-6 h-6 text-white" />
             </motion.button>
             <motion.button
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.9 }}
               onClick={() => swiperRef.current?.slideNext()}
-              className="p-3 bg-white rounded-full shadow-lg hover:shadow-xl border border-gray-200 transition-all duration-300"
+              className="p-3 bg-black rounded-full shadow-lg hover:shadow-xl transition-all duration-300"
             >
-              <ChevronRight className="w-6 h-6 text-gray-600" />
+              <ChevronRight className="w-6 h-6 text-white" />
             </motion.button>
           </div>
         </motion.div>
@@ -275,7 +275,7 @@ export default function TestimonialsPartners() {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="text-center"
         >
-          <h3 className="text-3xl font-bold text-gray-900 mb-8">Trusted Partners</h3>
+          <h3 className="text-3xl font-bold text-black mb-8">Trusted Partners</h3>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
             {partners.map((partner, index) => (
               <motion.div
@@ -286,11 +286,11 @@ export default function TestimonialsPartners() {
                 whileHover={{ y: -5, scale: 1.05 }}
                 className="bg-white rounded-xl p-6 shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300"
               >
-                <div className="w-16 h-16 bg-gray-100 rounded-lg flex items-center justify-center mx-auto mb-3">
-                  <div className="text-2xl font-bold text-gray-400">{partner.name.charAt(0)}</div>
+                <div className="w-16 h-16 bg-black rounded-lg flex items-center justify-center mx-auto mb-3">
+                  <div className="text-2xl font-bold text-white">{partner.name.charAt(0)}</div>
                 </div>
-                <div className="font-semibold text-gray-900 text-sm">{partner.name}</div>
-                <div className="text-xs text-gray-500 mt-1">{partner.category}</div>
+                <div className="font-semibold text-black text-sm">{partner.name}</div>
+                <div className="text-xs text-black mt-1">{partner.category}</div>
               </motion.div>
             ))}
           </div>
